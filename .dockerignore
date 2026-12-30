@@ -1,0 +1,6 @@
+.git
+.pgdata
+.env
+web/node_modules
+web/dist
+backend/vendor
