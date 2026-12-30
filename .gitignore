@@ -1,0 +1,18 @@
+# Binaries & build artifacts
+backend/bin/
+backend/server
+backend/vendor/
+web/dist/
+web/node_modules/
+web/tsconfig.tsbuildinfo
+*.log
+
+# Local database & env
+.pgdata/
+.env
+.env.local
+
+# OS & editor
+.DS_Store
+.idea/
+.vscode/
