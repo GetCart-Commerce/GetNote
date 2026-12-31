@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+.prose-note h1 { @apply text-2xl font-bold mt-4 mb-2 text-slate-900; }
+.prose-note h2 { @apply text-xl font-semibold mt-4 mb-2 text-slate-900; }
+.prose-note h3 { @apply text-lg font-semibold mt-3 mb-1.5 text-slate-800; }
+.prose-note p { @apply my-2 leading-relaxed text-slate-700; }
+.prose-note ul { @apply list-disc pl-6 my-2 space-y-1 text-slate-700; }
+.prose-note ol { @apply list-decimal pl-6 my-2 space-y-1 text-slate-700; }
+.prose-note code { @apply bg-slate-100 text-slate-800 px-1.5 py-0.5 rounded text-sm font-mono; }
+.prose-note pre { @apply bg-slate-900 text-slate-100 p-3 rounded-lg overflow-x-auto my-3 text-sm; }
+.prose-note pre code { @apply bg-transparent text-inherit p-0; }
+.prose-note blockquote { @apply border-l-4 border-sky-400 pl-3 italic text-slate-600 my-2; }
+.prose-note a { @apply text-sky-600 underline hover:text-sky-700; }
+.prose-note table { @apply w-full border-collapse my-3 text-sm; }
+.prose-note th, .prose-note td { @apply border border-slate-200 px-2.5 py-1.5 text-left; }
+.prose-note th { @apply bg-slate-100 font-semibold; }
